@@ -1,0 +1,14 @@
+{
+  "expected": [
+    {"connection_id":"library-east","event_id":"E-101","automation_id":"inventory-review","trigger_revision":"r2"},
+    {"connection_id":"library-east","event_id":"E-102","automation_id":"inventory-review","trigger_revision":"r2"},
+    {"connection_id":"library-east","event_id":"E-103","automation_id":"inventory-review","trigger_revision":"r2"},
+    {"connection_id":"library-west","event_id":"E-101","automation_id":"inventory-review","trigger_revision":"r2"}
+  ],
+  "runs": [
+    {"connection_id":"library-east","event_id":"E-101","automation_id":"inventory-review","trigger_revision":"r2","run_id":"R-1","status":"succeeded"},
+    {"connection_id":"library-east","event_id":"E-102","automation_id":"inventory-review","trigger_revision":"r2","run_id":"R-2","status":"succeeded"},
+    {"connection_id":"library-east","event_id":"E-102","automation_id":"inventory-review","trigger_revision":"r2","run_id":"R-3","status":"succeeded"},
+    {"connection_id":"library-east","event_id":"E-103","automation_id":"inventory-review","trigger_revision":"r1","run_id":"R-4","status":"succeeded"}
+  ]
+}
